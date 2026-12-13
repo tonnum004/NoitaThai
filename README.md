@@ -1,6 +1,8 @@
-# Noita ภาษาไทย
+# Noita ภาษาไทย (mod แปลไทย)
 
-ม็อดแปลเกม Noita เป็นภาษาไทย พร้อมฟอนต์พิกเซลไทย
+ม็อดแปลไทยเกม [Noita](https://store.steampowered.com/app/881100/) บน Steam ทำให้เกมเป็นภาษาไทย พร้อมฟอนต์พิกเซลไทยและตัวติดตั้งคลิกเดียว | Thai translation mod for Noita
+
+หน้าเว็บ: https://tonnum004.github.io/NoitaThai/ · ดาวน์โหลด: [Releases](https://github.com/tonnum004/NoitaThai/releases/latest)
 
 ## ติดตั้ง
 
